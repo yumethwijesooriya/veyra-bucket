@@ -1,0 +1,30 @@
+
+{
+    "version": "1.0.0",
+    "description": "Free, open-source desktop activity tracker for studies, fitness, sports, and productivity.",
+    "homepage": "https://github.com/yumethwijesooriya/VEYRA",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/yumethwijesooriya/VEYRA/releases/download/v1.0.0/VEYRA-Setup-1.0.0.exe",
+            "hash": "47dcc148ef3719b7e65b45d76e5d8ae48da80c021f8710a8844e8e4da221f1dc"
+        }
+    },
+    "innosetup": true,
+    "shortcuts": [
+        [
+            "VEYRA.exe",
+            "VEYRA"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/yumethwijesooriya/VEYRA"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/yumethwijesooriya/VEYRA/releases/download/v$version/VEYRA-Setup-$version.exe"
+            }
+        }
+    }
+}
