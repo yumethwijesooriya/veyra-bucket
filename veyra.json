@@ -1,3 +1,4 @@
+```json
 {
     "version": "1.1.0",
     "description": "Free, open-source desktop activity tracker for studies, fitness, sports, and productivity.",
@@ -27,3 +28,4 @@
         }
     }
 }
+```
